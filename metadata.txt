@@ -1,0 +1,21 @@
+[general]
+name=Direct import DMF to QGIS
+name[uk]=Прямий імпорт файлів DMF в QGIS
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+version=0.1.0.47
+description=Direct import of geometry from DMF files into temporary QGIS layers or GeoPackage.
+about=Reads DMF files and preserves XYZ coordinates, object parameters, table contents, and original binary attributes. Import is possible simply by dragging a file into the QGIS window.
+description[uk]=Прямий імпорт геометрії з файлів DMF у тимчасові шари QGIS або GeoPackage.
+about[uk]=Читає файли DMF, зберігає координати XYZ, параметри об’єктів, вміст таблиць та оригінальні бінарні атрибути. Можна імпортувати простим перетягуванням файлу у вікно QGIS.
+author=suprun
+email=suprun.serhiy+qgis@gmail.com
+category=Vector
+icon=icon.png
+repository=https://github.com/suprun/dmf-to-qgis
+homepage=https://github.com/suprun/dmf-to-qgis/blob/main/README.md
+tracker=https://github.com/suprun/dmf-to-qgis/issues
+tags=dmf,import,geopackage,ukraine
+experimental=True
+deprecated=False
+hasProcessingProvider=False
